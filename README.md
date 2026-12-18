@@ -28,6 +28,7 @@ hepsi testlidir (`python -m unittest discover -s tests`).
 | | **yapilandirma-denetim** | sshd_config, Dockerfile, nginx ve Apache denetimi |
 | | **ssh-anahtar-denetim** | authorized_keys: zayıf/kısa anahtar, tekrar, kısıtlama eksikliği |
 | | **crontab-bak** | crontab kalıcılık avı: curl|sh, ters kabuk, /tmp, @reboot |
+| | **sudoers-bak** | sudoers aşırı yetki: NOPASSWD ALL, GTFOBins, joker, env_keep |
 | | **regex-bak** | Regex ReDoS riski (statik) |
 | Kendi cihazın | **butunluk** | Dosya bütünlük izleme (SHA-256 + HMAC) |
 | | **yedek-dogrula** | Kaynak/yedek içerik karşılaştırma |
