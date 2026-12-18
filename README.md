@@ -50,6 +50,7 @@ hepsi testlidir (`python -m unittest discover -s tests`).
 | | **ssh-config-bak** | ~/.ssh/config: StrictHostKeyChecking no, ForwardAgent, zayıf şifre |
 | | **env-bak** | .env: zayıf/boş sır, DEBUG, ALLOWED_HOSTS=*, bağlantı dizesinde parola (değer göstermez) |
 | | **github-actions-bak** | GitHub Actions: betik enjeksiyonu, pull_request_target, SHA sabitleme, izinler |
+| | **k8s-bak** | Kubernetes YAML: privileged, hostPath/docker.sock, RBAC joker, :latest |
 
 ## Ortak tasarım ilkeleri (mülakatta söylenebilecekler)
 
