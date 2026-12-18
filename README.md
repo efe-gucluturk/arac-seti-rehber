@@ -30,6 +30,7 @@ hepsi testlidir (`python -m unittest discover -s tests`).
 | | **crontab-bak** | crontab kalıcılık avı: curl|sh, ters kabuk, /tmp, @reboot |
 | | **sudoers-bak** | sudoers aşırı yetki: NOPASSWD ALL, GTFOBins, joker, env_keep |
 | | **systemd-bak** | systemd servis kalıcılığı: /tmp, curl|sh, sertleştirme eksikleri |
+| | **hosts-bak** | hosts dosyası: sahte yönlendirme, antivirüs engelleme, localhost kaçırma |
 | | **regex-bak** | Regex ReDoS riski (statik) |
 | Kendi cihazın | **butunluk** | Dosya bütünlük izleme (SHA-256 + HMAC) |
 | | **yedek-dogrula** | Kaynak/yedek içerik karşılaştırma |
