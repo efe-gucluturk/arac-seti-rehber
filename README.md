@@ -47,6 +47,7 @@ hepsi testlidir (`python -m unittest discover -s tests`).
 | | **haftalik-ozet** | Haftalık özet raporu |
 | | **md-arama** | Not klasöründe arama |
 | | **url-bak** | URL listesi: @ yanıltması, gizli IP, punycode, çift uzantı, açık yönlendirme |
+| | **ssh-config-bak** | ~/.ssh/config: StrictHostKeyChecking no, ForwardAgent, zayıf şifre |
 
 ## Ortak tasarım ilkeleri (mülakatta söylenebilecekler)
 
