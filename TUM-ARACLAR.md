@@ -1,6 +1,6 @@
 # Tüm araçlar (otomatik dizin)
 
-Bu liste her aracın README'sindeki ilk açıklama cümlesinden üretildi. Hepsi yalnızca Python standart kütüphanesi kullanır, salt okunurdur, testlidir ve **hiçbiri push edilmemiştir**.
+Bu liste her aracın README'sindeki ilk açıklama cümlesinden üretildi. Hepsi yalnızca Python standart kütüphanesi kullanır, salt okunurdur ve testlidir. **Bu dizindeki araçların yalnızca bir kısmı GitHub'da yayındadır**; geri kalanı yerel çalışma kopyasında tutulur.
 
 Toplam: 488 araç.
 
