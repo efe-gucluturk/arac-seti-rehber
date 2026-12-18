@@ -51,6 +51,7 @@ hepsi testlidir (`python -m unittest discover -s tests`).
 | | **env-bak** | .env: zayıf/boş sır, DEBUG, ALLOWED_HOSTS=*, bağlantı dizesinde parola (değer göstermez) |
 | | **github-actions-bak** | GitHub Actions: betik enjeksiyonu, pull_request_target, SHA sabitleme, izinler |
 | | **k8s-bak** | Kubernetes YAML: privileged, hostPath/docker.sock, RBAC joker, :latest |
+| | **terraform-bak** | Terraform: 0.0.0.0/0, public S3, publicly_accessible, şifreleme, gömülü parola |
 
 ## Ortak tasarım ilkeleri (mülakatta söylenebilecekler)
 
