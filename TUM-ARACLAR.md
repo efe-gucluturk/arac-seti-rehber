@@ -2,11 +2,10 @@
 
 Bu liste her aracın README'sindeki ilk açıklama cümlesinden üretildi. Hepsi yalnızca Python standart kütüphanesi kullanır, salt okunurdur, testlidir ve **hiçbiri push edilmemiştir**.
 
-Toplam: 338 araç.
+Toplam: 337 araç.
 
 | Araç | Ne yapar |
 |---|---|
-| .claude |  |
 | ag-analiz | Klasik .pcap dosyasından trafik özeti çıkarır ve basit şüpheli davranışları işaretler. |
 | alarm-ozet | SIEM alarm CSV'sinde en çok tetiklenen kuralları, gürültü payını, kapanış sürelerini ve kapanmamış kritik alarmları ö... |
 | ale-hesap | Nicel risk hesabı: SLE, ALE (= SLE x ARO) ve önlemin maliyet-fayda dengesini CSV'den hesaplar. |
