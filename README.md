@@ -25,7 +25,7 @@ hepsi testlidir (`python -m unittest discover -s tests`).
 | | **hash-taniyici** | Hash/kodlama tanıma |
 | | **baslikbak** | HTTP güvenlik başlığı denetimi |
 | | **bagimlilikbak** | Bağımlılıkları yerel zafiyet listesiyle eşleştirir |
-| | **yapilandirma-denetim** | sshd_config, Dockerfile ve nginx denetimi |
+| | **yapilandirma-denetim** | sshd_config, Dockerfile, nginx ve Apache denetimi |
 | | **regex-bak** | Regex ReDoS riski (statik) |
 | Kendi cihazın | **butunluk** | Dosya bütünlük izleme (SHA-256 + HMAC) |
 | | **yedek-dogrula** | Kaynak/yedek içerik karşılaştırma |
