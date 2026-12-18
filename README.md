@@ -9,6 +9,7 @@ hepsi testlidir (`python -m unittest discover -s tests`).
 | Alan | Araç | Ne yapar |
 |---|---|---|
 | E-posta | **phishlens** | `.eml` dosyasında oltalama belirtileri (SPF/DKIM, Reply-To, link uyuşmazlığı, tehlikeli ek) |
+| | **eposta-yolu** | `Received` zinciri: sunucu yolu, gecikme, tutarsızlık |
 | Log analizi | **authwatch** | sshd logunda kaba kuvvet / spray / ele geçirme |
 | | **web-saldiri** | Web erişim logunda SQLi/XSS/traversal/tarama izleri |
 | | **windows-olay** | Windows güvenlik olay XML'inde 4625/4720/1102 vb. |
@@ -24,7 +25,8 @@ hepsi testlidir (`python -m unittest discover -s tests`).
 | | **hash-taniyici** | Hash/kodlama tanıma |
 | | **baslikbak** | HTTP güvenlik başlığı denetimi |
 | | **bagimlilikbak** | Bağımlılıkları yerel zafiyet listesiyle eşleştirir |
-| | **yapilandirma-denetim** | sshd_config ve Dockerfile denetimi |
+| | **yapilandirma-denetim** | sshd_config, Dockerfile ve nginx denetimi |
+| | **regex-bak** | Regex ReDoS riski (statik) |
 | Kendi cihazın | **butunluk** | Dosya bütünlük izleme (SHA-256 + HMAC) |
 | | **yedek-dogrula** | Kaynak/yedek içerik karşılaştırma |
 | | **kopya-bulucu** | Yinelenen dosya bulucu (silmez) |
